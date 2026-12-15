@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакти — VELOCITY</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">
+    <span class="brand-mark">V</span>
+    VELOCITY<span class="brand-dot">.</span>
+    <span class="brand-author">by Svanidze</span>
+</a>
+<button class="menu-toggle"
+        aria-label="Відкрити меню"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="main-nav">
+        <a href="index.html">Головна</a><a href="cars.html">Автомобілі</a
+        ><a href="bikes.html">Мотоцикли</a><a href="about.html">Про проєкт</a
+        ><a class="nav-cta active" href="contact.html">Контакти ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="contact-wrap section-pad">
+        <div class="section-kicker">LET'S CONNECT / 004</div>
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow">HAVE A QUESTION?</p>
+            <h1>LET'S<br /><em>TALK.</em></h1>
+            <p class="lead">
+              Є ідея, пропозиція або просто хочеш обговорити автомобілі? Напиши
+              повідомлення.
+            </p>
+            <div class="contact-note">
+              VELOCITY / PERSONAL AUTOMOTIVE SELECTION<br />UKRAINE · 2026
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <label for="name">ІМ'Я</label
+            ><input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Як до тебе звертатися?"
+              required
+            /><label for="email">EMAIL</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="name@example.com"
+              required
+            /><label for="topic">ТЕМА</label>
+
+<div class="custom-dropdown" id="topicDropdown">
+
+    <select id="topic" name="topic" class="topic-native" tabindex="-1" aria-hidden="true">
+        <option value="Загальне питання" selected>Загальне питання</option>
+        <option value="Автомобілі">Автомобілі</option>
+        <option value="Мотоцикли">Мотоцикли</option>
+        <option value="Співпраця">Співпраця</option>
+    </select>
+
+    <button
+        type="button"
+        class="dropdown-trigger"
+        aria-haspopup="listbox"
+        aria-expanded="false"
+        aria-label="Тема повідомлення"
+    >
+        <span class="dropdown-value">Загальне питання</span>
+        <span class="dropdown-arrow">⌄</span>
+    </button>
+
+    <div class="dropdown-menu" role="listbox" aria-label="Виберіть тему">
+        <div class="dropdown-option selected" role="option" aria-selected="true" tabindex="-1" data-value="Загальне питання">
+            <span>Загальне питання</span>
+            <span class="option-check">✓</span>
+        </div>
+
+        <div class="dropdown-option" role="option" aria-selected="false" tabindex="-1" data-value="Автомобілі">
+            <span>Автомобілі</span>
+            <span class="option-check">✓</span>
+        </div>
+
+        <div class="dropdown-option" role="option" aria-selected="false" tabindex="-1" data-value="Мотоцикли">
+            <span>Мотоцикли</span>
+            <span class="option-check">✓</span>
+        </div>
+
+        <div class="dropdown-option" role="option" aria-selected="false" tabindex="-1" data-value="Співпраця">
+            <span>Співпраця</span>
+            <span class="option-check">✓</span>
+        </div>
+    </div>
+
+</div>
+
+<label for="message">ПОВІДОМЛЕННЯ</label
+            ><textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Твоє повідомлення..."
+              required
+            ></textarea
+            ><button class="btn btn-light" type="submit">
+              Надіслати повідомлення ↗
+            </button>
+            <p class="form-status" id="formStatus" aria-live="polite">
+              Демо-форма: повідомлення не надсилається на сервер.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <a class="brand" href="index.html">
+    <span class="brand-mark">V</span>
+    VELOCITY<span class="brand-dot">.</span>
+    <span class="brand-author">by Svanidze</span>
+</a>
+<span>PERSONAL AUTOMOTIVE SELECTION</span><span>© 2026 VELOCITY</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
